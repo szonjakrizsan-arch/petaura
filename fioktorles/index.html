@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pet Aura – fiók és adatok törlése · Account deletion</title>
+<meta name="description" content="Pet Aura: fiók és adatok törlése · How to delete your Pet Aura account and data">
+<style>
+:root{color-scheme:dark}
+body{margin:0;background:radial-gradient(120% 80% at 50% 0%,#3a1d63,#1a0d30 70%);color:#f3e6c8;font:17px/1.6 Georgia,'Times New Roman',serif;min-height:100vh}
+main{max-width:720px;margin:0 auto;padding:28px 20px 48px}
+.brand{text-align:center;color:#e9c46f;letter-spacing:.2em;font-size:15px;margin-bottom:14px}
+.lang{display:flex;gap:8px;justify-content:center;margin:0 0 22px}
+.lang button{font:inherit;font-size:15px;padding:6px 16px;border-radius:999px;border:1px solid #c9953f;background:transparent;color:#f3e6c8;cursor:pointer}
+.lang button[aria-pressed=true]{background:#e9c46f;color:#2a1448;font-weight:700}
+h1{color:#f6dca0;font-size:26px;line-height:1.25;text-align:center;margin:0 0 22px}
+section{background:#2a1448cc;border:1px solid #c9953f66;border-radius:16px;padding:14px 18px;margin:0 0 14px}
+h2{color:#e9c46f;font-size:18px;margin:0 0 4px}
+p{margin:0}
+a{color:#f6dca0}
+article[hidden]{display:none}
+</style></head><body><main>
+<div class="brand">✦ PET AURA ✦</div>
+<div class="lang"><button data-set="hu" aria-pressed="true">Magyar</button><button data-set="en" aria-pressed="false">English</button></div>
+<article lang="hu" data-l="hu"><h1>Pet Aura – fiók és adatok törlése</h1><section><h2>Ha az app még a telefonodon van:</h2><p>nyisd meg a Fiók oldalt, és válaszd a „Fiók törlése” lehetőséget. Ilyenkor a szerverünkről törlődik a fiókod és minden hozzá tartozó adat (a tárolt aura-eredmények és az utolsó használat napja), a telefonodról pedig a kedvenceid, a fotóid és a mentett elemzéseid. Ha csak a telefonon tárolt adatokat szeretnéd törölni, válaszd a „Minden adat törlése erről a telefonról” lehetőséget.</p></section><section><h2>Ha már eltávolítottad az appot, és nem mentetted el a fiókodat:</h2><p>a fiókod névtelen, ezért nem tudjuk azonosítani, így kérésre sem tudjuk törölni. A névtelen fiók 12 hónap használat nélkül magától, véglegesen törlődik, a hozzá tartozó összes adattal együtt. Fotót a szerverünk nem tárol, a kedvenceid adatai pedig csak a telefonodon voltak, ezért ezek az alkalmazás eltávolításával törlődnek a telefonodról.</p></section><section><h2>Ha elmentetted a fiókodat (e-mail-címmel vagy Google-fiókkal):</h2><p>írj a <a href="mailto:petaura.privacy@gmail.com">petaura.privacy@gmail.com</a> címre arról az e-mail-címről, amellyel a fiókot elmentetted. A törlést legkésőbb egy hónapon belül elvégezzük.</p></section><section><h2>Amit a törlés után is megőrzünk:</h2><p>csak azt, amit jogszabály ír elő, az adatvédelmi tájékoztatóban leírt ideig.</p></section><section><h2>Előfizetés:</h2><p>a fiók törlése a megújuló Google Play-előfizetést nem mondja le. Azt a Play Áruházban külön kell lemondanod.</p></section></article>
+<article lang="en" data-l="en"><h1>Pet Aura – Delete your account and data</h1><section><h2>If the app is still on your phone:</h2><p>open the Account page and choose “Delete account”. This deletes your account and all data that belongs to it from our server (your stored aura results and the date you last used the app), and deletes your pets, photos and saved analyses from your phone. If you only want to delete the data stored on your phone, choose “Delete all data from this phone”.</p></section><section><h2>If you have already uninstalled the app and did not save your account:</h2><p>your account is anonymous, so we have no way to identify it, which means we cannot delete it on request either. An anonymous account is deleted automatically and permanently, together with all data that belongs to it, once it has gone unused for 12 months. Our server does not store photos, and your pets’ data was only ever on your phone, so uninstalling the app deletes both from your phone.</p></section><section><h2>If you saved your account (with an email address or a Google account):</h2><p>email us at <a href="mailto:petaura.privacy@gmail.com">petaura.privacy@gmail.com</a> from the email address you used to save your account. We will delete it within one month at the latest.</p></section><section><h2>What we keep after deletion:</h2><p>only what the law requires us to keep, for the period described in the privacy policy.</p></section><section><h2>Subscription:</h2><p>deleting your account does not cancel an auto-renewing Google Play subscription. You need to cancel it separately in the Play Store.</p></section></article>
+</main>
+<script>
+const set=(l)=>{document.querySelectorAll('article').forEach(a=>a.hidden=a.dataset.l!==l);document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));document.documentElement.lang=l;};
+document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>set(b.dataset.set));
+set(new URLSearchParams(location.search).get('lang')||((navigator.language||'').toLowerCase().startsWith('hu')?'hu':'en'));
+</script></body></html>
